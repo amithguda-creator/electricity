@@ -1,0 +1,38 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity bill Calculator</title>
+    <link rel="stylesheet" href="../Electricity bill calculator/EBC.css" type="text/css"></link>
+</head>
+<body>
+     <div class="container">
+<div class="form-box">
+<h2>Electricity Bill Calculator</h2>
+<h3>G.V.V.Amith---2500030411</h3>
+<div class="example"><h3> Current Tariff Slabs</h3></div>
+<table width="80px" height="50px">
+    <tr>
+        <th>units</th>
+        <th>Rate per Unit($)</th>
+    </tr>
+    <tr text align="center">
+        <tr><td>0-100</td>
+        <td>5</td></tr>
+       <tr> <td>101-200</td>
+    <td>7</td></tr>
+      <tr><td>200 and above(201+)</td>
+    <td>10</td></tr>
+    </tr>
+</table>
+<h3> Enter Units Consumed</h3>
+<input type="number" id="units" placeholder="Enter Units" ><br><br>
+<button onclick="calculateBill()">Calculate</button>
+<p id="result"></p>
+</div>
+     </div>
+     <script src="./EBC.js"></script>
+
+</body>
+</html>
